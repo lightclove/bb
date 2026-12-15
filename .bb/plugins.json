@@ -1,0 +1,1 @@
+{"schemaVersion":1,"name":"bb-community-tools","plugins":[{"name":"cursor-controls","source":"./plugins/cursor-controls"},{"name":"task-evidence","source":"./plugins/task-evidence"},{"name":"context-audit","source":"./plugins/context-audit"}]}
