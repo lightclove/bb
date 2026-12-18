@@ -1,0 +1,39 @@
+:root, .light {
+  --primary: #096447;
+  --primary-foreground: #ffffff;
+  --diff-added: #106341;
+  --diff-removed: #a72d40;
+  --sidebar: #eff4f1;
+  --ring: #177a56;
+  --font-mono: "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+}
+.dark {
+  --canvas: #151718;
+  --sidebar: #101213;
+  --card: #1b1e20;
+  --popover: #202425;
+  --secondary: #25292b;
+  --muted: #212526;
+  --surface-recessed-solid: #111314;
+  --ink: #c5cbca;
+  --foreground: #c5cbca;
+  --sidebar-foreground: #bac4c0;
+  --muted-foreground: #a1aca9;
+  --subtle-foreground: #919e99;
+  --primary: #74dba5;
+  --primary-foreground: #0b2117;
+  --ring: #62ce96;
+  --file-accent: #7cdba9;
+  --timeline-accent: #7cdba9;
+  --success: #79dca4;
+  --diff-added: #7de3a3;
+  --diff-removed: #ff939c;
+  --destructive-text: #ff939c;
+  --surface-selected: #203d31;
+  --state-active: #213b31;
+  --state-hover: #252c29;
+  --sidebar-accent: #242a28;
+  --border: #353a3c;
+  --border-seam: #2d3233;
+  --sidebar-border: #292d2e;
+}

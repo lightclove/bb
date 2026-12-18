@@ -4,7 +4,7 @@
 
 ### Keep the evidence. See the context. Recover the rules.
 
-Three focused, experimental plugins for [BB](https://getbb.app).
+Four focused, experimental plugins for [BB](https://getbb.app).
 
 **TypeScript · MIT · BB 0.52.0 · SDK 0.6.255**
 
@@ -12,6 +12,7 @@ Three focused, experimental plugins for [BB](https://getbb.app).
 
 | Plugin | What it does | What it does not claim |
 | --- | --- | --- |
+| [Verdant](plugins/verdant) | Dark theme, file review, hunk navigation and editor links | A standalone IDE |
 | [Task Evidence](plugins/task-evidence) | Thread criteria, evidence references, revision checks | Automatic verification of task completion |
 | [Context Audit](plugins/context-audit) | Provider usage and a bounded event sample | Token attribution, savings estimates, total billing |
 | [Cursor Controls](plugins/cursor-controls) | Finder shortcut, context warnings, rule recovery reminders | Enforced model compliance |
@@ -23,6 +24,7 @@ Standalone repositories: [Task Evidence](https://github.com/lightclove/bb-task-e
 ## Install one plugin
 
 ```sh
+bb plugin install git:https://github.com/lightclove/bb.git@main --plugin verdant
 bb plugin install git:https://github.com/lightclove/bb.git@main --plugin task-evidence
 bb plugin install git:https://github.com/lightclove/bb.git@main --plugin context-audit
 bb plugin install git:https://github.com/lightclove/bb.git@main --plugin cursor-controls

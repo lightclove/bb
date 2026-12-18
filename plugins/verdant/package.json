@@ -1,0 +1,18 @@
+{
+  "name": "bb-plugin-verdant",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "bb": ">=0.52.0", "bbPluginSdk": ">=0.6.255 <0.7.0" },
+  "scripts": { "build": "bb plugin build", "test": "bun test", "typecheck": "tsc --noEmit" },
+  "bb": {
+    "name": "Verdant",
+    "description": "Review changes by file and hunk, track progress and open code in BB.",
+    "branding": { "icon": "GitCompare" },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "themes": [{ "id": "forest", "name": "Verdant Forest", "css": "./forest.css" }]
+  },
+  "dependencies": { "zod": "^4.6.5" },
+  "devDependencies": { "@get-bb/plugin-sdk": "0.6.255", "@types/bun": "^1.3.0", "@types/react": "^19.0.0", "typescript": "^5.7.0" }
+}
